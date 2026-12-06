@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "repo": "NetZene/NetZene-Downloads",
+  "note": "Image store catalog. source: github = hosted on NetZene's GitHub releases (free licence), vendor = downloaded straight from the maker's server, manual = licensed image you get from the vendor and import.",
+  "items": [
+    {
+      "id": "firefox-tinycore",
+      "name": "Firefox browser (TinyCore Linux 6.4)",
+      "vendor": "browser",
+      "kind": "browser",
+      "template": "firefox",
+      "file": "linux-tinycore-linux-6.4-firefox-33.1.1-2.img",
+      "size": 93257728,
+      "sha256": "f08bad4a53b41dc131676b1366f3ae540b8d22099316c5935eeff9bbbc4d6261",
+      "source": "github",
+      "url": "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/linux-tinycore-linux-6.4-firefox-33.1.1-2.img",
+      "license": "Open source (TinyCore Linux GPL, Firefox MPL 2.0). Appliance from the GNS3 registry.",
+      "note": "The browser node used on Windows (no Docker). Already part of the Windows installer."
+    },
+    {
+      "id": "mikrotik-chr-7.16",
+      "name": "MikroTik CHR 7.16",
+      "vendor": "mikrotik",
+      "kind": "router",
+      "template": "mikrotik-chr",
+      "file": "chr-7.16.img",
+      "size": 134217728,
+      "sha256": "4deb372735e4e6e722c62ea834bdc19c806324576b82624eb55b825ab5b70d04",
+      "source": "vendor",
+      "url": "https://download.mikrotik.com/routeros/7.16/chr-7.16.img.zip",
+      "zip": true,
+      "page": "https://mikrotik.com/download",
+      "license": "Free download from MikroTik. Without a licence the speed is limited to 1 Mbit/s per interface (enough for labs).",
+      "note": "Downloaded straight from MikroTik's server."
+    },
+    {
+      "id": "cisco-iosv",
+      "name": "Cisco IOSv 15.9",
+      "vendor": "cisco",
+      "kind": "router",
+      "template": "cisco-iosv",
+      "file": "vios-adventerprisek9-m.spa.159-3.m10.qcow2",
+      "size": 128450560,
+      "source": "manual",
+      "page": "https://www.cisco.com/c/en/us/products/cloud-systems-management/modeling-labs/index.html",
+      "license": "Cisco licence: comes with Cisco Modeling Labs (CML). Cannot be shared.",
+      "note": "In CML the file is in the refplat ISO, folder virl-base-images/iosv-*."
+    },
+    {
+      "id": "cisco-iosvl2",
+      "name": "Cisco IOSvL2 switch",
+      "vendor": "cisco",
+      "kind": "switch",
+      "template": "cisco-iosvl2",
+      "file": "vios_l2-adventerprisek9-m.ssa.high_iron_20200929.qcow2",
+      "source": "manual",
+      "page": "https://www.cisco.com/c/en/us/products/cloud-systems-management/modeling-labs/index.html",
+      "license": "Cisco licence: comes with Cisco Modeling Labs (CML). Cannot be shared.",
+      "note": "In CML the file is in the refplat ISO, folder virl-base-images/iosvl2-*."
+    },
+    {
+      "id": "cisco-c7200",
+      "name": "Cisco 7200 (Dynamips)",
+      "vendor": "cisco",
+      "kind": "router",
+      "template": "cisco-c7200",
+      "file": "c7200-adventerprisek9-mz.153-3.XB12.image",
+      "source": "manual",
+      "page": "https://software.cisco.com/download/home",
+      "license": "Cisco licence: needs a Cisco service contract. Cannot be shared.",
+      "note": "Any c7200-*.image or .bin file works."
+    },
+    {
+      "id": "cisco-csr1000v",
+      "name": "Cisco CSR1000v",
+      "vendor": "cisco",
+      "kind": "router",
+      "template": "cisco-csr1000v",
+      "file": "csr1000v-universalk9.17.03.08a-serial.qcow2",
+      "source": "manual",
+      "page": "https://software.cisco.com/download/home",
+      "license": "Cisco licence (Cisco account). Cannot be shared.",
+      "note": "Take the -serial.qcow2 file."
+    },
+    {
+      "id": "fortigate-7.4",
+      "name": "FortiGate VM 7.4",
+      "vendor": "fortinet",
+      "kind": "firewall",
+      "template": "fortigate",
+      "file": "FGT_VM64_KVM-v7.4.7.M-build2731-FORTINET.out.kvm.qcow2",
+      "size": 138084352,
+      "source": "manual",
+      "page": "https://support.fortinet.com/",
+      "license": "Fortinet licence: free Fortinet account (permanent trial licence). Cannot be shared.",
+      "note": "Support › VM Images › FortiGate › KVM: download the .out.kvm.zip and import the qcow2 inside it."
+    },
+    {
+      "id": "huawei-ne40e",
+      "name": "Huawei NE40E",
+      "vendor": "huawei",
+      "kind": "router",
+      "template": "huawei-ne40e",
+      "file": "NE40E.qcow2",
+      "size": 496369664,
+      "source": "manual",
+      "page": "https://support.huawei.com/enterprise/",
+      "license": "Huawei licence (Huawei support account). Cannot be shared.",
+      "note": "The NE40E image of the Huawei eNSP Pro / lab package."
+    }
+  ]
+}
