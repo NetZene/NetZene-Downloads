@@ -3,15 +3,15 @@
   "repo": "NetZene/NetZene-Downloads",
   "note": "Image store catalog. source: github = hosted on TELIX's GitHub releases (free licence), vendor = downloaded straight from the maker's server, manual = licensed image you get from the vendor and import.",
   "app": {
-    "version": "1.1.2",
+    "version": "1.1.3",
     "date": "2026-12-11",
     "windows": {
-      "file": "TELIX-Emulator-Setup-1.1.2.exe",
-      "url": "https://github.com/NetZene/NetZene-Downloads/releases/download/v1.1.2/TELIX-Emulator-Setup-1.1.2.exe",
-      "size": 269869862,
-      "sha256": "9ee9837d841b882b11094901bbb271ff7d6f7c4e0e28ffb6e3158060c239aa1f"
+      "file": "TELIX-Emulator-Setup-1.1.3.exe",
+      "url": "https://github.com/NetZene/NetZene-Downloads/releases/download/v1.1.3/TELIX-Emulator-Setup-1.1.3.exe",
+      "size": 269869986,
+      "sha256": "def8fe1fc08805f3d830c7ed285db5decd670420de84f98b1821dd4bdd6c34ad"
     },
-    "notes": "https://github.com/NetZene/NetZene-Downloads/releases/tag/v1.1.2"
+    "notes": "https://github.com/NetZene/NetZene-Downloads/releases/tag/v1.1.3"
   },
   "items": [
     {
