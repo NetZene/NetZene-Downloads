@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "repo": "NetZene/NetZene-Downloads",
   "note": "Image store catalog. source: github = hosted on NetZene's GitHub releases (free licence), vendor = downloaded straight from the maker's server, manual = licensed image you get from the vendor and import.",
   "items": [
@@ -14,7 +14,7 @@
       "sha256": "f08bad4a53b41dc131676b1366f3ae540b8d22099316c5935eeff9bbbc4d6261",
       "source": "github",
       "url": "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/linux-tinycore-linux-6.4-firefox-33.1.1-2.img",
-      "license": "Open source (TinyCore Linux GPL, Firefox MPL 2.0). Appliance from the GNS3 registry.",
+      "license": "Open source (TinyCore Linux GPL, Firefox MPL 2.0).",
       "note": "The browser node used on Windows (no Docker). Already part of the Windows installer."
     },
     {
@@ -84,16 +84,16 @@
     },
     {
       "id": "fortigate-7.4",
-      "name": "FortiGate VM 7.4",
+      "name": "FortiGate VM 7.4.14 (KVM)",
       "vendor": "fortinet",
       "kind": "firewall",
       "template": "fortigate",
-      "file": "FGT_VM64_KVM-v7.4.7.M-build2731-FORTINET.out.kvm.qcow2",
-      "size": 138084352,
+      "file": "FGT_VM64_KVM-v7.4.14.M-build2949-FORTINET.out.kvm.qcow2",
+      "size": 108527616,
       "source": "manual",
       "page": "https://support.fortinet.com/",
       "license": "Fortinet licence: free Fortinet account (permanent trial licence). Cannot be shared.",
-      "note": "Support › VM Images › FortiGate › KVM: download the .out.kvm.zip and import the qcow2 inside it."
+      "note": "Support › VM Images › FortiGate › KVM: download the .out.kvm.zip and import the qcow2 inside it (fortios.qcow2). Take the KVM file, not ALI/AWS/Azure: cloud images wait for their cloud and refuse admin with an empty password."
     },
     {
       "id": "huawei-ne40e",
@@ -107,6 +107,179 @@
       "page": "https://support.huawei.com/enterprise/",
       "license": "Huawei licence (Huawei support account). Cannot be shared.",
       "note": "The NE40E image of the Huawei eNSP Pro / lab package."
+    },
+    {
+      "id": "pfsense-2.7.0",
+      "name": "pfSense CE 2.7.0",
+      "vendor": "pfsense",
+      "kind": "firewall",
+      "template": "pfsense",
+      "file": "pfSense-CE-2.7.0-RELEASE-amd64.iso",
+      "size": 765218816,
+      "sha256": "7e09d0d03f3c4b430155256486e5fd370dfcb12ee855abc86be8f83d487354bd",
+      "source": "vendor",
+      "url": "https://atxfiles.netgate.com/mirror/downloads/pfSense-CE-2.7.0-RELEASE-amd64.iso.gz",
+      "gz": true,
+      "page": "https://www.pfsense.org/download/",
+      "license": "Free and open source (Apache 2.0), from Netgate.",
+      "note": "Downloaded straight from Netgate's mirror (compressed, unpacked here)."
+    },
+    {
+      "id": "truenas-13.0-u6.2",
+      "name": "TrueNAS CORE 13.0-U6.2",
+      "vendor": "truenas",
+      "kind": "host",
+      "template": "truenas",
+      "file": "TrueNAS-13.0-U6.2.iso",
+      "size": 1049112576,
+      "sha256": "07135465b4873880493b376b3b13b9a20956296917b949865cc6cd59d6a9ac37",
+      "source": "vendor",
+      "url": "https://download.freenas.org/13.0/STABLE/U6.2/x64/TrueNAS-13.0-U6.2.iso",
+      "page": "https://www.truenas.com/download-truenas-core/",
+      "license": "Free and open source (BSD), from iXsystems.",
+      "note": "Downloaded straight from iXsystems' server."
+    },
+    {
+      "id": "ubuntu-cloud-24.10",
+      "name": "Ubuntu 24.10 Cloud Guest",
+      "vendor": "linux",
+      "kind": "host",
+      "template": "ubuntu-cloud",
+      "file": "ubuntu-24.10-server-cloudimg-amd64.img",
+      "size": 616503808,
+      "sha256": "69f31d3208895e5f646e345fbc95190e5e311ecd1359a4d6ee2c0b6483ceca03",
+      "source": "vendor",
+      "url": "https://cloud-images.ubuntu.com/releases/oracular/release/ubuntu-24.10-server-cloudimg-amd64.img",
+      "page": "https://cloud-images.ubuntu.com/",
+      "license": "Free (Canonical, open source).",
+      "note": "Downloaded straight from Ubuntu. Login ubuntu / ubuntu."
+    },
+    {
+      "id": "librenms-23.11.0",
+      "name": "LibreNMS 23.11 (network monitoring)",
+      "vendor": "linux",
+      "kind": "host",
+      "template": "librenms",
+      "file": "librenms-23.11.0.qcow2",
+      "size": 2083651584,
+      "sha256": "aa73e68afdeda608fe8426d7356b4d4696fd66688ce4c062a8ab32d6f56f82d6",
+      "source": "cloudflare",
+      "url": "https://netzene-images.netzene.workers.dev/librenms-23.11.0.qcow2",
+      "page": "https://docs.librenms.org/Installation/Images/",
+      "license": "Free and open source (GPLv3): the official LibreNMS appliance (Ubuntu 22.04), converted to qcow2 by NetZene.",
+      "note": "Ready to run (2.1 GB). Web: librenms / D32fwefwef, console: librenms / CDne3fwdfds. Monitors routers, DWDM gear and base stations by SNMP.",
+      "mirrors": [
+        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/librenms-23.11.0.qcow2"
+      ]
+    },
+    {
+      "id": "open5gs-ueransim-5g-v1",
+      "name": "5G network in a VM: Open5GS core + UERANSIM gNB and phone",
+      "vendor": "linux",
+      "kind": "host",
+      "template": "open5gs",
+      "file": "open5gs-ueransim-5g-v1.qcow2",
+      "size": 1692401664,
+      "sha256": "cb1b4c9a203a1a41e4b6d961173e5cda6dd443aadae8b56350a56dab22be0c6a",
+      "source": "github",
+      "url": "https://netzene-images.netzene.workers.dev/open5gs-ueransim-5g-v1.qcow2",
+      "mirrors": ["https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/open5gs-ueransim-5g-v1.qcow2"],
+      "page": "https://open5gs.org",
+      "license": "Free and open source: Open5GS (AGPLv3), UERANSIM (GPLv3), MongoDB Community (SSPL), Ubuntu 24.04. Built by NetZene.",
+      "note": "A real 5G SA network: the simulated phone registers, gets an IP and reaches the Internet through the core (ubuntu / netzene, nz5g status). Make it the MME / AMF of a BBU with sudo nz5g mode core."
+    },
+    {
+      "id": "netzene-5g-srsran-v3",
+      "name": "Mobile network 5G/4G: Open5GS core, srsRAN base station, SIM cards, phones",
+      "vendor": "linux",
+      "kind": "host",
+      "template": "srsran5g",
+      "file": "netzene-5g-srsran-v3.qcow2",
+      "size": 1653407744,
+      "sha256": "3d4102e0ce20661935aae5c705eb4241864f5d13eb399c299abb666dccd2c5ef",
+      "source": "github",
+      "url": "https://netzene-images.netzene.workers.dev/netzene-5g-srsran-v3.qcow2",
+      "mirrors": ["https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/netzene-5g-srsran-v3.qcow2"],
+      "page": "https://open5gs.org",
+      "license": "Free and open source: Open5GS (AGPLv3), OCUDU / srsRAN Project and srsRAN 4G (AGPLv3), Kamailio (GPLv2), baresip (BSD), MongoDB Community (SSPL), Ubuntu 24.04. Built by NetZene.",
+      "note": "Real software end to end. Add Mobile phone devices next to it (or next to a BBU site whose MME / AMF is its IP): they register, browse, call and text each other from a phone screen in the app. Phones (srsUE) attach to a real gNB over a virtual radio, get an IP, browse the Internet, call each other and send SMS through the 5G core. SIM cards in the Open5GS WebUI (port 9999, admin / 1423) or with nz5g sim. Needs a CPU with AVX2, 8 GB RAM (about 1 GB more per extra phone) and 8 vCPUs."
+    },
+    {
+      "id": "cisco-c8000v",
+      "name": "Cisco Catalyst 8000v",
+      "vendor": "cisco",
+      "kind": "router",
+      "template": "cisco-c8000v",
+      "file": "C8000v.qcow2",
+      "source": "manual",
+      "page": "https://software.cisco.com/download/home",
+      "license": "Cisco licence. Cannot be shared."
+    },
+    {
+      "id": "cisco-nxosv",
+      "name": "Cisco NX-OSv 7.3",
+      "vendor": "cisco",
+      "kind": "switch",
+      "template": "cisco-nxosv",
+      "file": "titanium-final.7.3.0.D1.1.qcow2",
+      "source": "manual",
+      "page": "https://www.cisco.com/c/en/us/products/cloud-systems-management/modeling-labs/index.html",
+      "license": "Cisco licence: comes with Cisco Modeling Labs (CML). Cannot be shared."
+    },
+    {
+      "id": "citrix-sdwan-11.4",
+      "name": "Citrix SD-WAN 11.4",
+      "vendor": "citrix",
+      "kind": "router",
+      "template": "citrix-sdwan",
+      "file": "ctx-sdw-os-11.4.1.27_kvm.qcow2",
+      "source": "manual",
+      "page": "https://www.citrix.com/downloads/",
+      "license": "Citrix licence. Cannot be shared."
+    },
+    {
+      "id": "huawei-ar",
+      "name": "Huawei AR1000v",
+      "vendor": "huawei",
+      "kind": "router",
+      "template": "huawei-ar",
+      "file": "AR.qcow2",
+      "source": "manual",
+      "page": "https://support.huawei.com/enterprise/en/index.html",
+      "license": "Huawei licence. Cannot be shared."
+    },
+    {
+      "id": "huawei-usg6000v",
+      "name": "Huawei USG6000V",
+      "vendor": "huawei",
+      "kind": "firewall",
+      "template": "huawei-usg6000v",
+      "file": "USG6K.qcow2",
+      "source": "manual",
+      "page": "https://support.huawei.com/enterprise/en/index.html",
+      "license": "Huawei licence. Cannot be shared."
+    },
+    {
+      "id": "huawei-ce12800",
+      "name": "Huawei CE12800",
+      "vendor": "huawei",
+      "kind": "switch",
+      "template": "huawei-ce12800",
+      "file": "CE12800.qcow2",
+      "source": "manual",
+      "page": "https://support.huawei.com/enterprise/en/index.html",
+      "license": "Huawei licence. Cannot be shared."
+    },
+    {
+      "id": "huawei-ce6800",
+      "name": "Huawei CE6800",
+      "vendor": "huawei",
+      "kind": "switch",
+      "template": "huawei-ce6800",
+      "file": "CE6800.qcow2",
+      "source": "manual",
+      "page": "https://support.huawei.com/enterprise/en/index.html",
+      "license": "Huawei licence. Cannot be shared."
     }
   ]
 }
