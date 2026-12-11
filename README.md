@@ -5,8 +5,17 @@ Official downloads for **NetZene Emulator**, a desktop app for building network 
 
 ## Windows
 
-Get the latest **NetZene-Emulator-Setup-*.exe** from [Releases](../../releases), and check it against
-`SHA256SUMS.txt`. Windows 10/11, 64-bit. If it is not signed yet, Windows shows "Windows protected your PC":
+**Latest version: 1.1.1** (11 December 2026)
+
+- [Download NetZene-Emulator-Setup-1.1.1.exe](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.1.1/NetZene-Emulator-Setup-1.1.1.exe) (257 MB)
+- [SHA256SUMS.txt](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.1.1/SHA256SUMS.txt): `33dbcb7cff1d410686bce7313af00c38d90bdb187769c7df3f908f1384e101b2`
+- [Release notes and older versions](../../releases)
+
+New in 1.1.1: Cisco IOSv / IOSvL2 courses (VLAN and VXLAN, STP, inter-VLAN, OSPF, DHCP), live packets for any device,
+IXP as a technology, NanoStation M2 / M5 with an airOS-style interface and a 3D view of the LEDs, tower sharing on
+BTS sites.
+
+Windows 10/11, 64-bit. If it is not signed yet, Windows shows "Windows protected your PC":
 click **More info › Run anyway**.
 
 ## Images

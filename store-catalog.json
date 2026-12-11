@@ -2,6 +2,17 @@
   "version": 2,
   "repo": "NetZene/NetZene-Downloads",
   "note": "Image store catalog. source: github = hosted on NetZene's GitHub releases (free licence), vendor = downloaded straight from the maker's server, manual = licensed image you get from the vendor and import.",
+  "app": {
+    "version": "1.1.1",
+    "date": "2026-12-11",
+    "windows": {
+      "file": "NetZene-Emulator-Setup-1.1.1.exe",
+      "url": "https://github.com/NetZene/NetZene-Downloads/releases/download/v1.1.1/NetZene-Emulator-Setup-1.1.1.exe",
+      "size": 269303260,
+      "sha256": "33dbcb7cff1d410686bce7313af00c38d90bdb187769c7df3f908f1384e101b2"
+    },
+    "notes": "https://github.com/NetZene/NetZene-Downloads/releases/tag/v1.1.1"
+  },
   "items": [
     {
       "id": "firefox-tinycore",
@@ -183,7 +194,9 @@
       "sha256": "cb1b4c9a203a1a41e4b6d961173e5cda6dd443aadae8b56350a56dab22be0c6a",
       "source": "github",
       "url": "https://netzene-images.netzene.workers.dev/open5gs-ueransim-5g-v1.qcow2",
-      "mirrors": ["https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/open5gs-ueransim-5g-v1.qcow2"],
+      "mirrors": [
+        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/open5gs-ueransim-5g-v1.qcow2"
+      ],
       "page": "https://open5gs.org",
       "license": "Free and open source: Open5GS (AGPLv3), UERANSIM (GPLv3), MongoDB Community (SSPL), Ubuntu 24.04. Built by NetZene.",
       "note": "A real 5G SA network: the simulated phone registers, gets an IP and reaches the Internet through the core (ubuntu / netzene, nz5g status). Make it the MME / AMF of a BBU with sudo nz5g mode core."
@@ -199,7 +212,9 @@
       "sha256": "3d4102e0ce20661935aae5c705eb4241864f5d13eb399c299abb666dccd2c5ef",
       "source": "github",
       "url": "https://netzene-images.netzene.workers.dev/netzene-5g-srsran-v3.qcow2",
-      "mirrors": ["https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/netzene-5g-srsran-v3.qcow2"],
+      "mirrors": [
+        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/netzene-5g-srsran-v3.qcow2"
+      ],
       "page": "https://open5gs.org",
       "license": "Free and open source: Open5GS (AGPLv3), OCUDU / srsRAN Project and srsRAN 4G (AGPLv3), Kamailio (GPLv2), baresip (BSD), MongoDB Community (SSPL), Ubuntu 24.04. Built by NetZene.",
       "note": "Real software end to end. Add Mobile phone devices next to it (or next to a BBU site whose MME / AMF is its IP): they register, browse, call and text each other from a phone screen in the app. Phones (srsUE) attach to a real gNB over a virtual radio, get an IP, browse the Internet, call each other and send SMS through the 5G core. SIM cards in the Open5GS WebUI (port 9999, admin / 1423) or with nz5g sim. Needs a CPU with AVX2, 8 GB RAM (about 1 GB more per extra phone) and 8 vCPUs."
