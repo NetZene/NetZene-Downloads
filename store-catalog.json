@@ -184,18 +184,18 @@
       ]
     },
     {
-      "id": "open5gs-ueransim-5g-v1",
+      "id": "open5gs-ueransim-5g-v2",
       "name": "5G network in a VM: Open5GS core + UERANSIM gNB and phone",
       "vendor": "linux",
       "kind": "host",
       "template": "open5gs",
-      "file": "open5gs-ueransim-5g-v1.qcow2",
+      "file": "open5gs-ueransim-5g-v2.qcow2",
       "size": 1692401664,
-      "sha256": "cb1b4c9a203a1a41e4b6d961173e5cda6dd443aadae8b56350a56dab22be0c6a",
+      "sha256": "53f42acc4b278065fc83d54441cc582325ed989f73312e9bf8ac547b9b5104b8",
       "source": "github",
-      "url": "https://netzene-images.netzene.workers.dev/open5gs-ueransim-5g-v1.qcow2",
+      "url": "https://netzene-images.netzene.workers.dev/open5gs-ueransim-5g-v2.qcow2",
       "mirrors": [
-        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/open5gs-ueransim-5g-v1.qcow2"
+        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/open5gs-ueransim-5g-v2.qcow2"
       ],
       "page": "https://open5gs.org",
       "license": "Free and open source: Open5GS (AGPLv3), UERANSIM (GPLv3), MongoDB Community (SSPL), Ubuntu 24.04. Built by TELIX.",
