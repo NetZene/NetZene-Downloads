@@ -152,60 +152,6 @@
       "note": "Downloaded straight from Ubuntu. Login ubuntu / ubuntu."
     },
     {
-      "id": "librenms-23.11.0",
-      "name": "LibreNMS 23.11 (network monitoring)",
-      "vendor": "linux",
-      "kind": "host",
-      "template": "librenms",
-      "file": "librenms-23.11.0.qcow2",
-      "size": 2083651584,
-      "sha256": "aa73e68afdeda608fe8426d7356b4d4696fd66688ce4c062a8ab32d6f56f82d6",
-      "source": "github",
-      "url": "https://netzene-images.netzene.workers.dev/librenms-23.11.0.qcow2",
-      "page": "https://docs.librenms.org/Installation/Images/",
-      "license": "Free and open source (GPLv3): the official LibreNMS appliance (Ubuntu 22.04), converted to qcow2 by TELIX.",
-      "note": "Ready to run (2.1 GB). Web: librenms / D32fwefwef, console: librenms / CDne3fwdfds. Monitors routers, DWDM gear and base stations by SNMP.",
-      "mirrors": [
-        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/librenms-23.11.0.qcow2"
-      ]
-    },
-    {
-      "id": "open5gs-ueransim-5g-v2",
-      "name": "5G network in a VM: Open5GS core + UERANSIM gNB and phone",
-      "vendor": "linux",
-      "kind": "host",
-      "template": "open5gs",
-      "file": "open5gs-ueransim-5g-v2.qcow2",
-      "size": 1692401664,
-      "sha256": "53f42acc4b278065fc83d54441cc582325ed989f73312e9bf8ac547b9b5104b8",
-      "source": "github",
-      "url": "https://netzene-images.netzene.workers.dev/open5gs-ueransim-5g-v2.qcow2",
-      "mirrors": [
-        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/open5gs-ueransim-5g-v2.qcow2"
-      ],
-      "page": "https://open5gs.org",
-      "license": "Free and open source: Open5GS (AGPLv3), UERANSIM (GPLv3), MongoDB Community (SSPL), Ubuntu 24.04. Built by TELIX.",
-      "note": "A real 5G SA network: the simulated phone registers, gets an IP and reaches the Internet through the core (ubuntu / netzene, nz5g status). Make it the MME / AMF of a BBU with sudo nz5g mode core."
-    },
-    {
-      "id": "netzene-5g-srsran-v3",
-      "name": "Mobile network 5G/4G: Open5GS core, srsRAN base station, SIM cards, phones",
-      "vendor": "linux",
-      "kind": "host",
-      "template": "srsran5g",
-      "file": "netzene-5g-srsran-v3.qcow2",
-      "size": 1653407744,
-      "sha256": "3d4102e0ce20661935aae5c705eb4241864f5d13eb399c299abb666dccd2c5ef",
-      "source": "github",
-      "url": "https://netzene-images.netzene.workers.dev/netzene-5g-srsran-v3.qcow2",
-      "mirrors": [
-        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/netzene-5g-srsran-v3.qcow2"
-      ],
-      "page": "https://open5gs.org",
-      "license": "Free and open source: Open5GS (AGPLv3), OCUDU / srsRAN Project and srsRAN 4G (AGPLv3), Kamailio (GPLv2), baresip (BSD), MongoDB Community (SSPL), Ubuntu 24.04. Built by TELIX.",
-      "note": "Real software end to end. Add Mobile phone devices next to it (or next to a BBU site whose MME / AMF is its IP): they register, browse, call and text each other from a phone screen in the app. Phones (srsUE) attach to a real gNB over a virtual radio, get an IP, browse the Internet, call each other and send SMS through the 5G core. SIM cards in the Open5GS WebUI (port 9999, admin / 1423) or with nz5g sim. Needs a CPU with AVX2, 8 GB RAM (about 1 GB more per extra phone) and 8 vCPUs."
-    },
-    {
       "id": "cisco-c8000v",
       "name": "Cisco Catalyst 8000v",
       "vendor": "cisco",
@@ -281,42 +227,6 @@
       "source": "manual",
       "page": "https://support.huawei.com/enterprise/en/index.html",
       "license": "Huawei licence. Cannot be shared."
-    },
-    {
-      "id": "ns3sim-3.41-v1",
-      "name": "Network simulator: ns-3 3.41 with ready examples (Ethernet, Wi-Fi, TCP, routing, LTE + EPC)",
-      "vendor": "linux",
-      "kind": "host",
-      "template": "ns3sim",
-      "file": "ns3sim-3.41-v1.qcow2",
-      "size": 1032585216,
-      "sha256": "3499015a4735eb6c1181e8f8f69305ebdfa89120c17bad2630055f6bd9bfdfe8",
-      "source": "github",
-      "url": "https://netzene-images.netzene.workers.dev/ns3sim-3.41-v1.qcow2",
-      "mirrors": [
-        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/ns3sim-3.41-v1.qcow2"
-      ],
-      "page": "https://www.nsnam.org",
-      "license": "Free and open source: ns-3 (GPLv2, nsnam.org) from Ubuntu 24.04, examples from the ns-3 project. Built by TELIX.",
-      "note": "The free replacement for OPNET / Riverbed Modeler (ubuntu / netzene): nzsim list, nzsim run second. Packet captures download from its web page (port 80) and open in Wireshark; nzsim build my.cc compiles your own."
-    },
-    {
-      "id": "rfplan-v1",
-      "name": "Radio planning: Signal-Server + SPLAT! (coverage maps, link profiles)",
-      "vendor": "linux",
-      "kind": "host",
-      "template": "rfplan",
-      "file": "rfplan-v1.qcow2",
-      "size": 1328873472,
-      "sha256": "a69923cbcd8843012a724f006b6cc354c881d198c52f9fac91eaf8a550cacf04",
-      "source": "github",
-      "url": "https://netzene-images.netzene.workers.dev/rfplan-v1.qcow2",
-      "mirrors": [
-        "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/rfplan-v1.qcow2"
-      ],
-      "page": "https://github.com/W3AXL/Signal-Server",
-      "license": "Free and open source: Signal-Server (GPLv2, W3AXL fork of CloudRF's), SPLAT! (GPLv2), terrain from SRTM (public domain, NASA). Built by TELIX.",
-      "note": "The free replacement for a planning tool like Atoll (ubuntu / netzene): nzrf demo, nzrf terrain LAT LON, nzrf cover SITE LAT LON, nzrf link NAME LAT LON LAT2 LON2. Maps, link profiles and KML on its web page (port 80)."
     }
   ]
 }
