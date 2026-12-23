@@ -26,8 +26,8 @@ and speed limits, radio planning with coverage predictions, buildings in 3D, VMw
 
 ## Images
 
-The app downloads free images from here (the Firefox browser appliance) and from the makers (MikroTik). Cisco,
-Fortinet and Huawei images are licensed by their vendors and are not hosted here.
+The Firefox browser appliance is a premium image: get it in *Tools › Image store* with a TELIX account. MikroTik images
+are downloaded from the maker. Cisco, Fortinet and Huawei images are licensed by their vendors and are not hosted here.
 
 `store-catalog.json` is the list the app reads (Tools › Image store).
 
