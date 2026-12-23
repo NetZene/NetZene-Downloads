@@ -1,22 +1,28 @@
-# NetZene Emulator — downloads
+# TELIX Emulator — downloads
 
-Official downloads for **NetZene Emulator**, a desktop app for building network labs with real device images
-(Cisco, Huawei, FortiGate, MikroTik), fiber/FTTH and GPON.
+Official downloads for **TELIX Emulator** (formerly NetZene Emulator), a desktop app for building network labs with
+real device images (Cisco, Huawei, FortiGate, MikroTik), fiber/FTTH, GPON, radio and CCTV.
 
-## Windows
+**Latest version: 1.3.1** (23 December 2026) · [Release notes](https://github.com/NetZene/NetZene-Downloads/releases/tag/v1.3.1) · [Older versions](../../releases)
 
-**Latest version: 1.1.1** (11 December 2026)
+| System | Download | Size |
+|---|---|---|
+| Windows 10/11, 64-bit | [TELIX-Emulator-Setup-1.3.1.exe](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.3.1/TELIX-Emulator-Setup-1.3.1.exe) | 260 MB |
+| Debian, Kali, Ubuntu | [telix_1.3.1_amd64.deb](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.3.1/telix_1.3.1_amd64.deb) | 186 MB |
+| TELIX OS (virtual machine or PC) | [TELIX-OS-1.3.1-public.iso](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.3.1/TELIX-OS-1.3.1-public.iso) | 1.6 GB |
 
-- [Download NetZene-Emulator-Setup-1.1.1.exe](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.1.1/NetZene-Emulator-Setup-1.1.1.exe) (257 MB)
-- [SHA256SUMS.txt](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.1.1/SHA256SUMS.txt): `33dbcb7cff1d410686bce7313af00c38d90bdb187769c7df3f908f1384e101b2`
-- [Release notes and older versions](../../releases)
+Check your download with [SHA256SUMS.txt](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.3.1/SHA256SUMS.txt).
 
-New in 1.1.1: Cisco IOSv / IOSvL2 courses (VLAN and VXLAN, STP, inter-VLAN, OSPF, DHCP), live packets for any device,
-IXP as a technology, NanoStation M2 / M5 with an airOS-style interface and a 3D view of the LEDs, tower sharing on
-BTS sites.
+## Install
 
-Windows 10/11, 64-bit. If it is not signed yet, Windows shows "Windows protected your PC":
-click **More info › Run anyway**.
+- **Windows:** run the installer. If Windows shows "Windows protected your PC", click **More info › Run anyway**.
+- **Linux:** `sudo apt install ./telix_1.3.1_amd64.deb`
+- **Already on 1.2.6?** *Help › Check for updates › Update*. Your projects and images are kept.
+
+## New in 1.3.1
+
+Connect a real phone to the lab by QR code (WireGuard), CCTV cameras and recorders, Internet lines with PPPoE, static IP
+and speed limits, radio planning with coverage predictions, buildings in 3D, VMware VMs, and WinBox 4.5.
 
 ## Images
 
@@ -26,5 +32,5 @@ Fortinet and Huawei images are licensed by their vendors and are not hosted here
 `store-catalog.json` is the list the app reads (Tools › Image store).
 
 ---
-NetZene Emulator is proprietary: © 2026 NetZene, all rights reserved. Free to install and use. The source code is
+TELIX Emulator is proprietary: © 2026 NetZene, all rights reserved. Free to install and use. The source code is
 not public.
