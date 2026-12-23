@@ -15,20 +15,6 @@
   },
   "items": [
     {
-      "id": "firefox-tinycore",
-      "name": "Firefox browser (TinyCore Linux 6.4)",
-      "vendor": "browser",
-      "kind": "browser",
-      "template": "firefox",
-      "file": "linux-tinycore-linux-6.4-firefox-33.1.1-2.img",
-      "size": 93257728,
-      "sha256": "f08bad4a53b41dc131676b1366f3ae540b8d22099316c5935eeff9bbbc4d6261",
-      "source": "github",
-      "url": "https://github.com/NetZene/NetZene-Downloads/releases/download/images-v1/linux-tinycore-linux-6.4-firefox-33.1.1-2.img",
-      "license": "Open source (TinyCore Linux GPL, Firefox MPL 2.0).",
-      "note": "The browser node used on Windows (no Docker). Already part of the Windows installer."
-    },
-    {
       "id": "mikrotik-chr-7.16",
       "name": "MikroTik CHR 7.16",
       "vendor": "mikrotik",
