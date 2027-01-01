@@ -3,21 +3,28 @@
 Official downloads for **TELIX Emulator** (formerly NetZene Emulator), a desktop app for building network labs with
 real device images (Cisco, Huawei, FortiGate, MikroTik), fiber/FTTH, GPON, radio and CCTV.
 
-**Latest version: 1.4.0** (31 December 2026) · [Release notes](https://github.com/NetZene/NetZene-Downloads/releases/tag/v1.4.0) · [Older versions](../../releases)
+**Latest version: 1.4.1** (1 January 2027) · [Release notes](https://github.com/NetZene/NetZene-Downloads/releases/tag/v1.4.1) · [Older versions](../../releases)
 
 | System | Download | Size |
 |---|---|---|
-| Windows 10/11, 64-bit | [TELIX-Emulator-Setup-1.4.0.exe](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.0/TELIX-Emulator-Setup-1.4.0.exe) | 262 MB |
-| Debian, Kali, Ubuntu | [telix_1.4.0_amd64.deb](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.0/telix_1.4.0_amd64.deb) | 188 MB |
-| TELIX OS (virtual machine or PC) | [TELIX-OS-1.4.0-public.iso](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.0/TELIX-OS-1.4.0-public.iso) | 1.8 GB |
+| Windows 10/11, 64-bit | [TELIX-Emulator-Setup-1.4.1.exe](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.1/TELIX-Emulator-Setup-1.4.1.exe) | 262 MB |
+| Debian, Kali, Ubuntu | [telix_1.4.1_amd64.deb](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.1/telix_1.4.1_amd64.deb) | 188 MB |
+| TELIX OS (virtual machine or PC) | [TELIX-OS-1.4.1-public.iso](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.1/TELIX-OS-1.4.1-public.iso) | 1.8 GB |
 
-Check your download with [SHA256SUMS.txt](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.0/SHA256SUMS.txt).
+Check your download with [SHA256SUMS.txt](https://github.com/NetZene/NetZene-Downloads/releases/download/v1.4.1/SHA256SUMS.txt).
 
 ## Install
 
 - **Windows:** run the installer. If Windows shows "Windows protected your PC", click **More info › Run anyway**.
-- **Linux:** `sudo apt install ./telix_1.4.0_amd64.deb`
+- **Linux:** `sudo apt install ./telix_1.4.1_amd64.deb`
 - **Already on an older version?** *Help › Check for updates › Update*. Your projects and images are kept.
+
+## New in 1.4.1
+
+New logo and new default colours (blue and dark ink, easier to read), Internet node Bridged and Host-only like in VMware, and a learning quiz of 32 questions in the Help menu.
+
+- **Unlock codes:** *Image store › Enter a code*. Paste the code TELIX sent you: its images or devices are on your account.
+- **Fixed:** a licensed image you imported yourself (your own Cisco, Huawei or Fortinet file) could not be bought, and was deleted after a few minutes.
 
 ## New in 1.4.0
 
